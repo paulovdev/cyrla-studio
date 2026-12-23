@@ -26,13 +26,12 @@ export default function Contact() {
       <Nav />
       <main className="relative">
         {/* Fundo fixo com gradiente */}
-        <div className="fixed inset-0 w-screen h-screen">
+        <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
           <Image
-            width={4420}
-            height={4080}
+            fill
             src="/images/gradient-bg.png"
             alt="Gradient background"
-            className="absolute object-cover size-full scale-125 brightness-60"
+            className="object-cover scale-125 brightness-60"
           />
         </div>
 

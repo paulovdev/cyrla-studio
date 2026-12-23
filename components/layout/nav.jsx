@@ -261,16 +261,12 @@ export function Nav() {
             className="hidden max-lg:flex fixed inset-0 h-dvh w-screen z-90 flex-col justify-between p-2.5 pt-25 pb-5 overflow-hidden"
           >
             {/* Background fixo */}
-            <div
-              className="fixed -top-5 -left-5 w-[calc(100%+2.5rem)] h-screen overflow-hidden -z-10 pointer-events-none
-              max-lg:-top-2.5 max-lg:-left-2.5 max-lg:w-[calc(100%+1.25rem)]"
-            >
+            <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
               <Image
-                width={4420}
-                height={4080}
+                fill
                 src="/images/gradient-bg.png"
                 alt="Gradient background"
-                className="object-cover size-full scale-125 brightness-60"
+                className="object-cover scale-125 brightness-60"
               />
             </div>
 

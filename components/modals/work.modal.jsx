@@ -161,16 +161,12 @@ export const WorkModal = ({ card, onClose }) => {
       >
         {/* Background dentro do modal */}
         <div className="sticky top-0 left-0 w-full h-0 overflow-visible -z-10 pointer-events-none">
-          <div
-            className="absolute -top-5 -left-5 w-[calc(100%+2.5rem)] h-screen overflow-hidden 
-          max-lg:-top-2.5 max-lg:-left-2.5 max-lg:w-[calc(100%+1.25rem)]"
-          >
+          <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
             <Image
-              width={4420}
-              height={4080}
+              fill
               src="/images/gradient-bg.png"
               alt="Gradient background"
-              className="object-cover size-full scale-125 brightness-60"
+              className="object-cover scale-125 brightness-60"
             />
           </div>
         </div>
@@ -216,7 +212,8 @@ export const WorkModal = ({ card, onClose }) => {
                   ease: [0.76, 0, 0.24, 1],
                 },
               }}
-              className="relative w-65 h-75 rounded-[10px] flex items-center justify-center overflow-hidden max-lg:w-60"
+              className="relative w-65 h-75 rounded-[10px] flex items-center justify-center overflow-hidden 
+              max-lg:w-60 max-md:w-50 max-md:h-70"
             >
               <Image
                 src={card.image}

@@ -73,13 +73,12 @@ export default function Home() {
       ) : null}
 
       {/* Fundo fixo com gradiente (fora do motion.div) */}
-      <div className="fixed inset-0 w-screen h-screen -z-10">
+      <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
         <Image
-          width={4420}
-          height={4080}
+          fill
           src="/images/gradient-bg.png"
           alt="Gradient background"
-          className="absolute object-cover size-full scale-125 brightness-60"
+          className="object-cover scale-125 brightness-60"
         />
       </div>
 
